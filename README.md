@@ -10,6 +10,14 @@
 | 引用与论文写作 | [参考文献格式怎么写](citations/README.md) | [GB/T 7714—2025 参考文献格式](citations/gbt-7714.md) |
 | 选刊、投稿与出版 | [期刊投稿流程](journal-submission/README.md) | [期刊投稿需要准备什么](journal-submission/checklist.md) |
 
+### 范例、模板与操作
+
+| 栏目 | 实例与操作 |
+| --- | --- |
+| 文献检索与综述 | [文献综述范例](literature-review/examples.md) · [系统综述与 PRISMA 流程图](literature-review/systematic-review.md) |
+| 引用与论文写作 | [Zotero Word 插件安装与排错](citations/zotero-word-plugin.md) · [APA 7 参考文献格式](citations/apa-7.md) |
+| 选刊、投稿与出版 | [英文投稿信模板](journal-submission/cover-letter.md) · [期刊版面费与 APC 查询](journal-submission/check-publication-fees.md) |
+
 另有五份 [Zotero 期刊参考文献格式指南](#按期刊查找-zotero-引用格式)，包含本刊的样式名、Word 设置、文内与文末示例及作者指南。
 
 ## 文献检索与综述（Literature Review）
