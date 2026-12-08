@@ -2,7 +2,15 @@
 
 面向高校教师和课题组的学术科研指南（Academic Research Guides）。围绕文献检索与综述、论文引用与写作、选刊与投稿、同行评审及返修整理可查证的操作资料。
 
-当前可查阅五份 **Zotero 期刊参考文献格式**指南。每份给出本刊的 Zotero 样式名、Word 设置、文内与文末示例，以及期刊作者指南。
+## 中文科研指南
+
+| 栏目 | 主指南 | 操作示例与清单 |
+| --- | --- | --- |
+| 文献检索与综述 | [文献综述怎么写](literature-review/README.md) | [文献检索式怎么写](literature-review/search-strategy.md) |
+| 引用与论文写作 | [参考文献格式怎么写](citations/README.md) | [GB/T 7714—2025 参考文献格式](citations/gbt-7714.md) |
+| 选刊、投稿与出版 | [期刊投稿流程](journal-submission/README.md) | [期刊投稿需要准备什么](journal-submission/checklist.md) |
+
+另有五份 [Zotero 期刊参考文献格式指南](#按期刊查找-zotero-引用格式)，包含本刊的样式名、Word 设置、文内与文末示例及作者指南。
 
 ## 文献检索与综述（Literature Review）
 
