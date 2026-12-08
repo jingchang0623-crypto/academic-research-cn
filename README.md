@@ -1,10 +1,16 @@
 # 高校教师科研工具箱
 
-按具体科研任务整理工具和操作指南。第一批收录五份 **Zotero 期刊参考文献格式**指南，适合正在用 Word 写论文、改投期刊或核对参考文献的高校教师和课题组成员。
+面向高校教师和课题组的学术科研指南（Academic Research Guides）。围绕文献检索与综述、论文引用与写作、选刊与投稿、同行评审及返修整理可查证的操作资料。
 
-每份指南都给出准确的 Zotero 样式名、Word 设置步骤、文内引用与文末参考文献示例，并链接期刊作者指南。
+当前可查阅五份 **Zotero 期刊参考文献格式**指南。每份给出本刊的 Zotero 样式名、Word 设置、文内与文末示例，以及期刊作者指南。
 
-## Zotero 期刊参考文献格式
+## Zotero 参考文献格式怎么改
+
+1. **安装样式。** 打开 Zotero 桌面端的「设置 → 引用 → 样式」，点击「获取更多样式」，按期刊全名搜索。手里已有 `.csl` 文件时，也可以点样式列表的 **+** 导入。
+2. **切换当前文档。** 在 Word 的 **Zotero → Document Preferences** 选择目标期刊样式。已有 Zotero 引文域和参考文献表会随文档样式更新。
+3. **核对内容。** 先修正 Zotero 条目的作者、年份、卷期、页码或 DOI，再在 Word 中点 **Refresh**。投稿要求以期刊当前的作者指南为准。 [Zotero 样式设置](https://www.zotero.org/support/preferences/cite) · [Word 插件说明](https://www.zotero.org/support/word_processor_plugin_usage)
+
+## 按期刊查找 Zotero 引用格式
 
 | 期刊 | ISSN-L | 核对重点 |
 | --- | --- | --- |
@@ -21,5 +27,12 @@
 3. 提交前打开本刊作者指南，核对当前稿件类型和投稿阶段的要求。
 
 示例使用真实出版物的 DOI 元数据，由 [Citation Style Language](https://citationstyles.org/) 样式和 Pandoc 生成。样式安装和 Word 操作可参阅 [Zotero 官方文档](https://www.zotero.org/support/word_processor_plugin_usage)。
+
+## 仓库范围
+
+- **文献检索与综述** · 数据库检索、去重、文献筛选与综合。
+- **引用与论文写作** · Zotero、EndNote、Mendeley 和 LaTeX/BibTeX 的引用任务。
+- **选刊、投稿与出版** · 期刊选择、投稿准备、稿件类型和费用核对。
+- **同行评审与返修** · 审稿意见梳理、逐条回应和修订核对。
 
 由知研工具志整理。
